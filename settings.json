@@ -1,0 +1,12 @@
+{
+  "app_name": "Orbit",
+  "subtitle": "NETWORK PACKET ANALYZER",
+  "primary_color": "#00E5FF",
+  "secondary_color": "#147D92",
+  "background_color": "#03070D",
+  "panel_color": "#07131D",
+  "alert_color": "#FF3B5C",
+  "capture_interface": "1",
+  "maximum_rows": 500
+}
+

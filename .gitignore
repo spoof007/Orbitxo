@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+*.pyc
+*.pcap
+*.pcapng
+!examples/Orbit-HTTP-image-demo.pcap
+!examples/Orbit-Three-Pictures.pcap
+*.keys
+*.log
+.env
+
+# Personal documentation stays outside the public repository.
+Orbit-Owners-Guide.html
+How-Orbit-Works.md
+Orbit-Private-Owner-Docs.zip
